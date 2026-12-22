@@ -3,7 +3,7 @@
 <h3 align="center">Software Engineer · Java, GCP &amp; Android</h3>
 
 <p align="center">
-  Building scalable, cloud-native backend systems on Google Cloud — backed by a strong foundation in Android engineering.
+  Building scalable, cloud-native backend systems with Java and Google Cloud.
 </p>
 
 <p align="center">
