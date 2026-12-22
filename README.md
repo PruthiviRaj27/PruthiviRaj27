@@ -1,16 +1,17 @@
 <h1 align="center">Hi there, I'm Pruthivi Raj 👋</h1>
 
-<h3 align="center">Android Developer</h3>
+<h3 align="center">Software Engineer · Java, GCP &amp; Android</h3>
+
+<p align="center">
+  Building scalable, cloud-native backend systems on Google Cloud — backed by a strong foundation in Android engineering.
+</p>
 
 <p align="center">
   <a href="https://pruthiviraj27.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=Web&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-255E63?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/pruthivi-raj-a072a91b0" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:pruthivirajm1997@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
@@ -18,12 +19,12 @@
 
 ### 💫 About Me
 
-- 🏢 I have over **3 years and 9 months of experience**, currently working as an Associate Consultant at Infosys.
-- 🔭 I specialize in **Android Development**, focusing heavily on video streaming, media playback, and performance optimization.
-- 📱 I independently build and publish apps on the Play Store, including **Jumble Android Game**, **Utility Hub**, and **Age Calculator**.
-- 🌱 I’m currently learning **Kotlin Multiplatform (KMP)** and exploring **AI & Python**, while deep-diving into video compression and DRM technologies.
-- 👯 I’m looking to collaborate on Android projects, especially involving media streaming, ExoPlayer, and KMP.
-- 🤝 I’m always open to discussing advanced video compression, FFmpeg optimizations, and leveraging GPUs for media processing.
+- 🏢 **Software Engineer** with **4.5+ years** of experience across backend and mobile systems.
+- ☕ Currently focused on **Backend Development** with **Java**, **Spring Boot**, **Spring Security**, **REST APIs**, and **microservices**.
+- ☁️ Building event-driven and cloud-native services on **Google Cloud Platform (GCP)** using **Cloud Run**, **Cloud Functions**, **Pub/Sub**, **GKE**, **Cloud SQL**, **BigQuery**, **Cloud Storage**, and **Firestore**.
+- 📱 Previously focused on **Android development** and independently published apps on Google Play, including *Utility Hub* and *Video Player Offline*.
+- 🌱 Exploring **AI & Python**, distributed systems design, and **Kotlin Multiplatform (KMP)**.
+- 🤝 Open to collaborating on **Java/Spring Boot backends**, **GCP cloud architecture**, and scalable API design.
 - ⚡ **Fun fact:** When I'm not coding, you can find me exploring open-source projects, playing AAA titles, or reverse-engineering tech!
 
 ---
@@ -32,32 +33,55 @@
 
 **Languages**
 
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Mobile App Development**
+**Backend &amp; Databases**
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Tools, CI/CD & Media**
+**Google Cloud Platform (GCP)**
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Fastlane](https://img.shields.io/badge/fastlane-%2382bd4e.svg?style=for-the-badge&logo=fastlane&logoColor=black)
-![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white)
-![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c)
-![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white)
+![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Pub/Sub](https://img.shields.io/badge/Pub%2FSub-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![GKE](https://img.shields.io/badge/GKE-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloud SQL](https://img.shields.io/badge/Cloud_SQL-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Cloud Storage](https://img.shields.io/badge/Cloud_Storage-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**DevOps, Tools &amp; Mobile**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Highlights | Tech Stack |
+| :--- | :--- | :--- |
+| **Cloud-Native Microservices** | Event-driven backend APIs, serverless workflows, and data services built on GCP | `Java` · `Spring Boot` · `GCP` · `PostgreSQL` · `Docker` |
+| **Utility Hub** | Multi-purpose everyday utility app suite on Google Play | `Kotlin` · `Android` |
+| **Video Player Offline** | Offline video playback app independently built and published on Google Play | `Kotlin` · `Android` |
+
+> 🔗 More projects and details on my [Portfolio](https://pruthiviraj27.github.io/portfolio/) *(add direct Play Store or GitHub repo links here anytime)*.
 
 ---
 
@@ -65,15 +89,12 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=PruthiviRaj27&theme=ocean_dark&hide_border=false&include_all_commits=true&count_private=true" width="450" height="195" />
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com/?user=PruthiviRaj27&theme=ocean_dark&hide_border=false" width="450" height="195" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PruthiviRaj27&theme=ocean_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" width="450" height="195" />
-</p>
-
-### 📈 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PruthiviRaj27&theme=tokyonight" />
 </p>
